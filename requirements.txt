@@ -1,0 +1,13 @@
+
+fastapi
+uvicorn
+sqlalchemy
+pydantic-settings
+pymupdf
+nltk
+python-multipart
+openai
+anthropic
+google-generativeai
+python-dotenv
+requests
